@@ -1,0 +1,4 @@
+interface:
+  display_name: "Goetia List"
+  short_description: "Find every Goetia skill and its GitHub page"
+  default_prompt: "Use $goetialist to list all my Goetia skills with their commands, purposes and GitHub links."
